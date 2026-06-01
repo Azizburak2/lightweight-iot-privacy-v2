@@ -1,0 +1,22 @@
+{
+  "name": "lightweight-iot-privacy",
+  "version": "1.0.0",
+  "description": "Privacy-preserving IoT data management using commitment schemes and nullifiers on Ethereum",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "compile:hardhat": "hardhat compile",
+    "test": "hardhat test --no-compile",
+    "test:full": "hardhat compile && hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "demo": "hardhat run scripts/demo.js   --network localhost",
+    "clean": "hardhat clean && rm -rf artifacts",
+    "compare": "node scripts/compare.js",
+    "evaluate": "node scripts/evaluate.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0",
+    "solc": "^0.8.24"
+  }
+}
